@@ -1,0 +1,1202 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "text": "."
+  },
+  {
+    "start": 30.0,
+    "end": 37.0,
+    "text": "."
+  },
+  {
+    "start": 37.0,
+    "end": 44.0,
+    "text": "."
+  },
+  {
+    "start": 44.0,
+    "end": 51.0,
+    "text": "."
+  },
+  {
+    "start": 51.0,
+    "end": 58.0,
+    "text": "."
+  },
+  {
+    "start": 58.0,
+    "end": 65.0,
+    "text": "."
+  },
+  {
+    "start": 65.0,
+    "end": 72.0,
+    "text": "."
+  },
+  {
+    "start": 72.0,
+    "end": 79.0,
+    "text": "."
+  },
+  {
+    "start": 79.0,
+    "end": 86.0,
+    "text": "."
+  },
+  {
+    "start": 86.0,
+    "end": 93.0,
+    "text": "."
+  },
+  {
+    "start": 93.0,
+    "end": 100.0,
+    "text": "."
+  },
+  {
+    "start": 100.0,
+    "end": 107.0,
+    "text": "."
+  },
+  {
+    "start": 107.0,
+    "end": 114.0,
+    "text": "."
+  },
+  {
+    "start": 114.0,
+    "end": 121.0,
+    "text": "."
+  },
+  {
+    "start": 121.0,
+    "end": 128.0,
+    "text": "."
+  },
+  {
+    "start": 128.0,
+    "end": 135.0,
+    "text": "."
+  },
+  {
+    "start": 135.0,
+    "end": 142.0,
+    "text": "."
+  },
+  {
+    "start": 142.0,
+    "end": 149.0,
+    "text": "."
+  },
+  {
+    "start": 149.0,
+    "end": 156.0,
+    "text": "."
+  },
+  {
+    "start": 156.0,
+    "end": 159.0,
+    "text": "."
+  },
+  {
+    "start": 159.0,
+    "end": 162.0,
+    "text": "."
+  },
+  {
+    "start": 162.0,
+    "end": 166.0,
+    "text": "."
+  },
+  {
+    "start": 166.0,
+    "end": 170.0,
+    "text": "."
+  },
+  {
+    "start": 170.0,
+    "end": 177.0,
+    "text": "."
+  },
+  {
+    "start": 177.0,
+    "end": 184.0,
+    "text": "."
+  },
+  {
+    "start": 184.0,
+    "end": 191.0,
+    "text": "."
+  },
+  {
+    "start": 191.0,
+    "end": 194.0,
+    "text": "."
+  },
+  {
+    "start": 194.0,
+    "end": 197.0,
+    "text": "."
+  },
+  {
+    "start": 197.0,
+    "end": 204.0,
+    "text": "."
+  },
+  {
+    "start": 204.0,
+    "end": 207.0,
+    "text": "."
+  },
+  {
+    "start": 207.0,
+    "end": 211.0,
+    "text": "."
+  },
+  {
+    "start": 211.0,
+    "end": 218.0,
+    "text": "."
+  },
+  {
+    "start": 218.0,
+    "end": 222.0,
+    "text": "."
+  },
+  {
+    "start": 222.0,
+    "end": 225.0,
+    "text": "."
+  },
+  {
+    "start": 225.0,
+    "end": 232.0,
+    "text": "."
+  },
+  {
+    "start": 232.0,
+    "end": 235.0,
+    "text": "."
+  },
+  {
+    "start": 235.0,
+    "end": 239.0,
+    "text": "."
+  },
+  {
+    "start": 239.0,
+    "end": 245.0,
+    "text": "."
+  },
+  {
+    "start": 245.0,
+    "end": 249.0,
+    "text": "."
+  },
+  {
+    "start": 249.0,
+    "end": 253.0,
+    "text": "."
+  },
+  {
+    "start": 253.0,
+    "end": 260.0,
+    "text": "."
+  },
+  {
+    "start": 260.0,
+    "end": 263.0,
+    "text": "."
+  },
+  {
+    "start": 263.0,
+    "end": 267.0,
+    "text": "."
+  },
+  {
+    "start": 267.0,
+    "end": 270.0,
+    "text": "."
+  },
+  {
+    "start": 270.0,
+    "end": 274.0,
+    "text": "."
+  },
+  {
+    "start": 274.0,
+    "end": 278.0,
+    "text": "."
+  },
+  {
+    "start": 278.0,
+    "end": 281.0,
+    "text": "."
+  },
+  {
+    "start": 281.0,
+    "end": 282.0,
+    "text": "."
+  },
+  {
+    "start": 282.0,
+    "end": 285.0,
+    "text": "."
+  },
+  {
+    "start": 285.0,
+    "end": 289.0,
+    "text": "."
+  },
+  {
+    "start": 289.0,
+    "end": 292.0,
+    "text": "."
+  },
+  {
+    "start": 292.0,
+    "end": 296.0,
+    "text": "."
+  },
+  {
+    "start": 296.0,
+    "end": 299.0,
+    "text": "."
+  },
+  {
+    "start": 299.0,
+    "end": 303.0,
+    "text": "."
+  },
+  {
+    "start": 303.0,
+    "end": 307.0,
+    "text": "."
+  },
+  {
+    "start": 307.0,
+    "end": 310.0,
+    "text": "."
+  },
+  {
+    "start": 310.0,
+    "end": 317.0,
+    "text": "."
+  },
+  {
+    "start": 317.0,
+    "end": 320.0,
+    "text": "."
+  },
+  {
+    "start": 320.0,
+    "end": 324.0,
+    "text": "."
+  },
+  {
+    "start": 324.0,
+    "end": 327.0,
+    "text": "."
+  },
+  {
+    "start": 327.0,
+    "end": 331.0,
+    "text": "."
+  },
+  {
+    "start": 331.0,
+    "end": 335.0,
+    "text": "."
+  },
+  {
+    "start": 335.0,
+    "end": 338.0,
+    "text": "."
+  },
+  {
+    "start": 338.0,
+    "end": 339.0,
+    "text": "."
+  },
+  {
+    "start": 339.0,
+    "end": 345.0,
+    "text": "."
+  },
+  {
+    "start": 345.0,
+    "end": 346.0,
+    "text": "."
+  },
+  {
+    "start": 346.0,
+    "end": 349.0,
+    "text": "."
+  },
+  {
+    "start": 349.0,
+    "end": 353.0,
+    "text": "."
+  },
+  {
+    "start": 353.0,
+    "end": 357.0,
+    "text": "."
+  },
+  {
+    "start": 357.0,
+    "end": 360.0,
+    "text": "."
+  },
+  {
+    "start": 360.0,
+    "end": 364.0,
+    "text": "."
+  },
+  {
+    "start": 364.0,
+    "end": 367.0,
+    "text": "."
+  },
+  {
+    "start": 367.0,
+    "end": 368.0,
+    "text": "."
+  },
+  {
+    "start": 368.0,
+    "end": 371.0,
+    "text": "."
+  },
+  {
+    "start": 371.0,
+    "end": 374.0,
+    "text": "."
+  },
+  {
+    "start": 374.0,
+    "end": 375.0,
+    "text": "."
+  },
+  {
+    "start": 375.0,
+    "end": 378.0,
+    "text": "."
+  },
+  {
+    "start": 378.0,
+    "end": 382.0,
+    "text": "."
+  },
+  {
+    "start": 382.0,
+    "end": 383.0,
+    "text": "."
+  },
+  {
+    "start": 383.0,
+    "end": 386.0,
+    "text": "."
+  },
+  {
+    "start": 386.0,
+    "end": 387.0,
+    "text": "."
+  },
+  {
+    "start": 387.0,
+    "end": 389.0,
+    "text": "."
+  },
+  {
+    "start": 389.0,
+    "end": 393.0,
+    "text": "."
+  },
+  {
+    "start": 393.0,
+    "end": 395.0,
+    "text": "."
+  },
+  {
+    "start": 395.0,
+    "end": 396.0,
+    "text": "."
+  },
+  {
+    "start": 396.0,
+    "end": 397.0,
+    "text": "."
+  },
+  {
+    "start": 397.0,
+    "end": 400.0,
+    "text": "."
+  },
+  {
+    "start": 400.0,
+    "end": 403.0,
+    "text": "."
+  },
+  {
+    "start": 403.0,
+    "end": 404.0,
+    "text": "."
+  },
+  {
+    "start": 404.0,
+    "end": 407.0,
+    "text": "."
+  },
+  {
+    "start": 407.0,
+    "end": 408.0,
+    "text": "."
+  },
+  {
+    "start": 408.0,
+    "end": 412.0,
+    "text": "."
+  },
+  {
+    "start": 412.0,
+    "end": 416.0,
+    "text": "."
+  },
+  {
+    "start": 416.0,
+    "end": 418.0,
+    "text": "."
+  },
+  {
+    "start": 418.0,
+    "end": 419.0,
+    "text": "."
+  },
+  {
+    "start": 419.0,
+    "end": 420.0,
+    "text": "."
+  },
+  {
+    "start": 420.0,
+    "end": 422.0,
+    "text": "."
+  },
+  {
+    "start": 422.0,
+    "end": 423.0,
+    "text": "."
+  },
+  {
+    "start": 423.0,
+    "end": 424.0,
+    "text": "."
+  },
+  {
+    "start": 424.0,
+    "end": 431.0,
+    "text": "The Savoy Ballroom in 1948 was with Lenny Lewis's band and we played opposite Cat Anderson's"
+  },
+  {
+    "start": 431.0,
+    "end": 432.0,
+    "text": "band."
+  },
+  {
+    "start": 432.0,
+    "end": 437.04,
+    "text": "Now, I remember Cat had a good band, we had a great band, it was a good band."
+  },
+  {
+    "start": 437.04,
+    "end": 441.0,
+    "text": "I'll kill you in our band and he had Cat Anderson in front of that band."
+  },
+  {
+    "start": 441.0,
+    "end": 444.8,
+    "text": "We had Fat Sport too, we had all these high note trunks."
+  },
+  {
+    "start": 444.8,
+    "end": 446.48,
+    "text": "Who knows who was better or what?"
+  },
+  {
+    "start": 446.48,
+    "end": 452.8,
+    "text": "All I know is that we tried our best to be better and I know they did too."
+  },
+  {
+    "start": 452.8,
+    "end": 459.96000000000004,
+    "text": "It was fun and I think that was, I had played other battles of bands with other bands."
+  },
+  {
+    "start": 459.96000000000004,
+    "end": 467.52000000000004,
+    "text": "The battles of the bands were basically bonus kind of dances for people but it was true"
+  },
+  {
+    "start": 467.52000000000004,
+    "end": 473.2,
+    "text": "that when a band got on a stage opposite another band, everybody really bore down."
+  },
+  {
+    "start": 473.2,
+    "end": 476.8,
+    "text": "And the Chick-web band had this going on for them all the time."
+  },
+  {
+    "start": 476.8,
+    "end": 482.68,
+    "text": "So he had to be on top of his game all the time and every drummer that came in there, like"
+  },
+  {
+    "start": 482.68,
+    "end": 486.72,
+    "text": "saying, oh my God, I got a battle, Chick-web."
+  },
+  {
+    "start": 486.72,
+    "end": 490.28000000000003,
+    "text": "And of course, Chick-web not only had a great band and being a great drummer then when Elephant's"
+  },
+  {
+    "start": 490.28000000000003,
+    "end": 492.52,
+    "text": "Gerald joined the band and became a hit, he really had it all."
+  },
+  {
+    "start": 492.52,
+    "end": 494.28000000000003,
+    "text": "I think it was a very, very example band."
+  },
+  {
+    "start": 494.28000000000003,
+    "end": 495.92,
+    "text": "Yeah, but see now, there you go again."
+  },
+  {
+    "start": 495.92,
+    "end": 500.32,
+    "text": "The band was not a hit until she joined and she was a nobody."
+  },
+  {
+    "start": 500.32,
+    "end": 506.28000000000003,
+    "text": "I mean, nobody ever heard of her, but her presence, same thing happened with the Basie band."
+  },
+  {
+    "start": 506.28000000000003,
+    "end": 509.76,
+    "text": "Basie band was scuffling like hell until Joe Williams joined it."
+  },
+  {
+    "start": 510.48,
+    "end": 511.96,
+    "text": "I mean, the second Basie band."
+  },
+  {
+    "start": 511.96,
+    "end": 516.96,
+    "text": "Well, yeah, but the first band went rushing, I mean, they worked themselves down to nothing,"
+  },
+  {
+    "start": 516.96,
+    "end": 520.76,
+    "text": "to where they had to break up."
+  },
+  {
+    "start": 520.76,
+    "end": 522.08,
+    "text": "People didn't appreciate that first."
+  },
+  {
+    "start": 522.08,
+    "end": 526.84,
+    "text": "That first band was a real jazz outfit, playing the real thing."
+  },
+  {
+    "start": 526.84,
+    "end": 527.84,
+    "text": "And the band didn't make it."
+  },
+  {
+    "start": 527.84,
+    "end": 529.84,
+    "text": "In 1948, it was over."
+  },
+  {
+    "start": 529.84,
+    "end": 536.28,
+    "text": "When they got back together again and back in the 50s, they came back as a more commercial"
+  },
+  {
+    "start": 536.28,
+    "end": 537.48,
+    "text": "kind of a band."
+  },
+  {
+    "start": 537.48,
+    "end": 542.36,
+    "text": "Bigger, let's solo's, more ensemble, and Joe Williams."
+  },
+  {
+    "start": 542.36,
+    "end": 544.52,
+    "text": "And of course, the people ate up Joe Williams."
+  },
+  {
+    "start": 544.52,
+    "end": 545.52,
+    "text": "I mean, why not?"
+  },
+  {
+    "start": 545.52,
+    "end": 547.24,
+    "text": "I mean, he's great."
+  },
+  {
+    "start": 547.24,
+    "end": 552.66,
+    "text": "But I mean, I'm saying, and the same thing with Chick Webb, you know, and listen, Stan Ken"
+  },
+  {
+    "start": 552.66,
+    "end": 555.64,
+    "text": "wouldn't have had anything without June Christie."
+  },
+  {
+    "start": 555.64,
+    "end": 566.0,
+    "text": "And it's been proven, you know, that and Woody's hits were vocals that he sang and Francis"
+  },
+  {
+    "start": 566.0,
+    "end": 575.4,
+    "text": "Wayne, you know, which proves to me that this world has never really accepted and Alington,"
+  },
+  {
+    "start": 575.4,
+    "end": 581.76,
+    "text": "it was his, Alington's pop music, his songs that made it for him."
+  },
+  {
+    "start": 581.76,
+    "end": 586.16,
+    "text": "His music, his compositions made it for us, the musicians."
+  },
+  {
+    "start": 586.16,
+    "end": 587.64,
+    "text": "We know how great he was."
+  },
+  {
+    "start": 587.64,
+    "end": 591.68,
+    "text": "But the people, when you say Duke Ellington, they think a satin bow."
+  },
+  {
+    "start": 591.68,
+    "end": 592.68,
+    "text": "Oh, yeah, sure."
+  },
+  {
+    "start": 592.6800000000001,
+    "end": 598.72,
+    "text": "They don't think, they don't think of a sophisticated lady, you know, and we know that."
+  },
+  {
+    "start": 598.72,
+    "end": 606.5600000000001,
+    "text": "And let's face it, nobody jazzed as we would like to have had it make it, never really did"
+  },
+  {
+    "start": 606.5600000000001,
+    "end": 615.1600000000001,
+    "text": "ever make it, you know, it's still struggling, and it always will, I guess, you know, unless"
+  },
+  {
+    "start": 615.1600000000001,
+    "end": 617.7600000000001,
+    "text": "you get the right singer."
+  },
+  {
+    "start": 617.7600000000001,
+    "end": 622.08,
+    "text": "It's 8.29, we're talking with Mel Lewis, you mentioned Mel Lewis as a singer in his band,"
+  },
+  {
+    "start": 622.08,
+    "end": 626.84,
+    "text": "I got a nice singer, Renee, yeah, Renee, of course, that's every Monday night down to"
+  },
+  {
+    "start": 626.84,
+    "end": 627.84,
+    "text": "Village Vanguard."
+  },
+  {
+    "start": 627.84,
+    "end": 629.84,
+    "text": "There's everyone knows going into their 24th year."
+  },
+  {
+    "start": 629.84,
+    "end": 632.6800000000001,
+    "text": "Right now, let's hear a couple more recordings by Chick Webb before we split."
+  },
+  {
+    "start": 632.6800000000001,
+    "end": 633.6800000000001,
+    "text": "Oh, okay."
+  },
+  {
+    "start": 633.6800000000001,
+    "end": 637.5200000000001,
+    "text": "And then we're going to hear a nice, healthy dose of Mel Lewis's jazz orchestra and some old"
+  },
+  {
+    "start": 637.5200000000001,
+    "end": 639.32,
+    "text": "and new Mel Lewis recordings."
+  },
+  {
+    "start": 639.32,
+    "end": 640.84,
+    "text": "Let's go with one more by Chick Webb."
+  },
+  {
+    "start": 640.84,
+    "end": 641.84,
+    "text": "This is Go Harlem."
+  },
+  {
+    "start": 641.84,
+    "end": 649.2800000000001,
+    "text": "He has a nice little solo on this."
+  },
+  {
+    "start": 919.28,
+    "end": 943.0,
+    "text": "Better than Liza, take it, Chick."
+  },
+  {
+    "start": 1063.0,
+    "end": 1068.12,
+    "text": "What do you have to say to that?"
+  },
+  {
+    "start": 1068.12,
+    "end": 1073.6,
+    "text": "Well, that's a little considerably faster than you get than the recording, the regular recording"
+  },
+  {
+    "start": 1073.6,
+    "end": 1074.6,
+    "text": "of it."
+  },
+  {
+    "start": 1074.6,
+    "end": 1079.8,
+    "text": "And it almost got away a few times, it was a little too bright."
+  },
+  {
+    "start": 1079.8,
+    "end": 1087.6,
+    "text": "But, see, Chick was the first drum soloist, I mean, he was the first to feature the drums,"
+  },
+  {
+    "start": 1087.6,
+    "end": 1090.76,
+    "text": "I mean, where people got excited watching, you know."
+  },
+  {
+    "start": 1090.76,
+    "end": 1096.52,
+    "text": "But the drag, Gene Cooper is the one who brought it to fruition, I mean, because Gene got"
+  },
+  {
+    "start": 1096.52,
+    "end": 1102.0,
+    "text": "it from him and was able to do it in Benny's band, although not as much as he was able to"
+  },
+  {
+    "start": 1102.0,
+    "end": 1104.72,
+    "text": "do it in his own band later on."
+  },
+  {
+    "start": 1104.72,
+    "end": 1106.96,
+    "text": "So that's actually where it went."
+  },
+  {
+    "start": 1106.96,
+    "end": 1112.48,
+    "text": "And then, of course, during that period, Buddy, who was a side man in Tommy Doris' band,"
+  },
+  {
+    "start": 1112.48,
+    "end": 1117.64,
+    "text": "was trying to couldn't wait for his chance to get his own band together so he could do it."
+  },
+  {
+    "start": 1117.64,
+    "end": 1121.5600000000002,
+    "text": "But it was Chick who they wanted to, they wanted to be him."
+  },
+  {
+    "start": 1121.5600000000002,
+    "end": 1127.0800000000002,
+    "text": "And because they had books, his book was built around his drumming and so were theirs."
+  },
+  {
+    "start": 1127.0800000000002,
+    "end": 1128.0800000000002,
+    "text": "That's very interesting."
+  },
+  {
+    "start": 1128.0800000000002,
+    "end": 1129.44,
+    "text": "So that might have been his outstanding influence."
+  },
+  {
+    "start": 1129.44,
+    "end": 1130.44,
+    "text": "Yeah."
+  },
+  {
+    "start": 1130.44,
+    "end": 1133.2,
+    "text": "The only thing, the only difference, the only thing I have to give Cooper more credit is that"
+  },
+  {
+    "start": 1133.2,
+    "end": 1140.68,
+    "text": "Cooper really had a fine musical band that really, when he featured himself, you knew he's"
+  },
+  {
+    "start": 1140.68,
+    "end": 1141.96,
+    "text": "going to be featured."
+  },
+  {
+    "start": 1141.96,
+    "end": 1146.92,
+    "text": "But in between that, he played for the people and he had a good modern band that played"
+  },
+  {
+    "start": 1146.92,
+    "end": 1150.16,
+    "text": "good music, for dancing and for listening."
+  },
+  {
+    "start": 1150.16,
+    "end": 1153.8400000000001,
+    "text": "And he featured his guys, you know, he didn't hog it."
+  },
+  {
+    "start": 1153.8400000000001,
+    "end": 1158.4,
+    "text": "And he didn't play, there was, and you know, he gave you the drum solo when he was ready"
+  },
+  {
+    "start": 1158.4,
+    "end": 1160.1200000000001,
+    "text": "when he felt like it."
+  },
+  {
+    "start": 1160.1200000000001,
+    "end": 1161.96,
+    "text": "But you didn't get one on every tune."
+  },
+  {
+    "start": 1161.96,
+    "end": 1162.96,
+    "text": "Whereas with Chick, you did."
+  },
+  {
+    "start": 1162.96,
+    "end": 1165.0800000000002,
+    "text": "You got a lot of it, you know."
+  },
+  {
+    "start": 1165.0800000000002,
+    "end": 1167.44,
+    "text": "But how can you fault the band?"
+  },
+  {
+    "start": 1167.44,
+    "end": 1173.6000000000001,
+    "text": "I mean, he had what he had and he knew he wasn't going to be here a long time and he knew"
+  },
+  {
+    "start": 1173.6000000000001,
+    "end": 1179.5200000000002,
+    "text": "he had something special and he wanted to be sure that it got out before he was gone."
+  },
+  {
+    "start": 1179.5200000000002,
+    "end": 1186.0000000000002,
+    "text": "I mean, we all, they know everybody knows and the write-up, the stories that he knew he"
+  },
+  {
+    "start": 1186.0000000000002,
+    "end": 1187.0000000000002,
+    "text": "was a."
+  },
+  {
+    "start": 1187.0000000000002,
+    "end": 1188.0000000000002,
+    "text": "Oh, yeah."
+  },
+  {
+    "start": 1188.0000000000002,
+    "end": 1192.3600000000001,
+    "text": "So he gave, he said, well, I got what I have to give and I'm going to give it and he did."
+  },
+  {
+    "start": 1192.3600000000001,
+    "end": 1196.4800000000002,
+    "text": "And he did get everybody else started because he gave ideas out, you know."
+  },
+  {
+    "start": 1196.4800000000002,
+    "end": 1198.6000000000001,
+    "text": "Mel Lewis is giving a lot of ideas out tonight."
+  },
+  {
+    "start": 1198.6000000000001,
+    "end": 1200.6000000000001,
+    "text": "We're going to be back next week with him."
+  },
+  {
+    "start": 1200.6000000000001,
+    "end": 1201.6000000000001,
+    "text": "Lauren Schoenberg here."
+  },
+  {
+    "start": 1201.6000000000001,
+    "end": 1206.0000000000002,
+    "text": "It's 8.39 and Mel is at the Fortune Garden tonight, has to make a gig with Steve Cune"
+  },
+  {
+    "start": 1206.0000000000002,
+    "end": 1207.3200000000002,
+    "text": "and Ron Carter."
+  },
+  {
+    "start": 1207.3200000000002,
+    "end": 1213.0000000000002,
+    "text": "And I'm headed down to the red blazer to work with Stan Reuben's band and that gig is coming"
+  },
+  {
+    "start": 1213.0000000000002,
+    "end": 1214.0000000000002,
+    "text": "up."
+  },
+  {
+    "start": 1214.0000000000002,
+    "end": 1215.0000000000002,
+    "text": "So we're both going to get out of here and get to the gig."
+  },
+  {
+    "start": 1215.0000000000002,
+    "end": 1221.42,
+    "text": "We'll be back next Wednesday night at 6 p.m. for three hours of more of the history of"
+  },
+  {
+    "start": 1221.42,
+    "end": 1222.42,
+    "text": "jazz drumming."
+  },
+  {
+    "start": 1222.42,
+    "end": 1223.4800000000002,
+    "text": "And we're going to pick up with Chick Webb."
+  },
+  {
+    "start": 1223.4800000000002,
+    "end": 1224.4800000000002,
+    "text": "We're not done with him."
+  },
+  {
+    "start": 1224.4800000000002,
+    "end": 1228.0000000000002,
+    "text": "We're going to hear some more great Chick Webb recordings and talk a lot more about Chick"
+  },
+  {
+    "start": 1228.0,
+    "end": 1229.0,
+    "text": "Webb."
+  },
+  {
+    "start": 1229.0,
+    "end": 1234.08,
+    "text": "And we'll get into big sit and jean and buddy and the shadow and the sunny gear and the rest"
+  },
+  {
+    "start": 1234.08,
+    "end": 1235.08,
+    "text": "of them."
+  },
+  {
+    "start": 1235.08,
+    "end": 1236.08,
+    "text": "It's going to be a fascinating show."
+  },
+  {
+    "start": 1236.08,
+    "end": 1237.8,
+    "text": "Next Wednesday night, please tell your friends."
+  },
+  {
+    "start": 1237.8,
+    "end": 1240.68,
+    "text": "But don't turn off the radio right now because we still have some great music for you."
+  },
+  {
+    "start": 1240.68,
+    "end": 1247.92,
+    "text": "We're going to go from an early Mel recording to a recent Mel recording inside the parameters"
+  },
+  {
+    "start": 1247.92,
+    "end": 1250.24,
+    "text": "of his career."
+  },
+  {
+    "start": 1250.24,
+    "end": 1254.52,
+    "text": "The first one is from the Model P, the Mel Lewis 6."
+  },
+  {
+    "start": 1254.52,
+    "end": 1256.2,
+    "text": "Could you introduce the band for us?"
+  },
+  {
+    "start": 1256.56,
+    "end": 1257.56,
+    "text": "Well, let's see."
+  },
+  {
+    "start": 1257.56,
+    "end": 1258.56,
+    "text": "What side are we going to play?"
+  },
+  {
+    "start": 1258.56,
+    "end": 1259.56,
+    "text": "Brookside."
+  },
+  {
+    "start": 1259.56,
+    "end": 1260.56,
+    "text": "Brookside, all right."
+  },
+  {
+    "start": 1260.56,
+    "end": 1266.56,
+    "text": "This Brookside is a few Bob Brookfire arrangements and compositions."
+  },
+  {
+    "start": 1266.56,
+    "end": 1269.32,
+    "text": "Brookside is by Bob Brookmeyer."
+  },
+  {
+    "start": 1269.32,
+    "end": 1273.2,
+    "text": "You took advantage of me as an arrangement by Bob and then the thing called zigzag, which"
+  },
+  {
+    "start": 1273.2,
+    "end": 1275.88,
+    "text": "is a composition by Bob."
+  },
+  {
+    "start": 1275.88,
+    "end": 1281.48,
+    "text": "And we will be featuring people such as Charlie Mariano, an alto and tenor, Bill Holman on"
+  },
+  {
+    "start": 1281.48,
+    "end": 1286.16,
+    "text": "tenor and baritone, Jack Sheldon on trumpet, Marty Page on piano, Buddy Clark on bass,"
+  },
+  {
+    "start": 1287.16,
+    "end": 1290.76,
+    "text": "recorded back in June of 1957."
+  },
+  {
+    "start": 1290.76,
+    "end": 1291.76,
+    "text": "The Mel Lewis 6th."
+  },
+  {
+    "start": 1291.76,
+    "end": 1295.76,
+    "text": "The Mel Lewis 6th, 10th on mode records."
+  },
+  {
+    "start": 1295.76,
+    "end": 1300.4,
+    "text": "And then we'll, after that, if there's any time left for 49 o'clock, we'll jump to the"
+  },
+  {
+    "start": 1300.4,
+    "end": 1304.52,
+    "text": "Mel Lewis Orchestra, 20 years of the Village Vanguard and here, Richie Dorose's beautiful arrangement"
+  },
+  {
+    "start": 1304.52,
+    "end": 1308.76,
+    "text": "of dearly beloved featuring Gary Samoian on the baritone sax."
+  },
+  {
+    "start": 1308.76,
+    "end": 1309.76,
+    "text": "Mel, thanks."
+  },
+  {
+    "start": 1309.76,
+    "end": 1310.76,
+    "text": "I'll see you next time."
+  },
+  {
+    "start": 1310.76,
+    "end": 1311.76,
+    "text": "Okay, Laura."
+  },
+  {
+    "start": 1311.76,
+    "end": 1312.76,
+    "text": "Yeah, I'm looking forward to next Wednesday."
+  },
+  {
+    "start": 1312.76,
+    "end": 1314.28,
+    "text": "Okay, and we'll see you all next Wednesday."
+  },
+  {
+    "start": 1314.28,
+    "end": 1318.36,
+    "text": "6 p.m. market on your counters, the history of jazz drumming, part two."
+  },
+  {
+    "start": 1318.36,
+    "end": 1323.08,
+    "text": "I'll be back next Tuesday at noon with Rich Kennedy on Tuesday afternoons out to lunch."
+  },
+  {
+    "start": 1323.08,
+    "end": 1325.76,
+    "text": "Stay tuned for more Mel Lewis radio."
+  }
+]
