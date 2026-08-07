@@ -43,23 +43,48 @@ def _part_bullets(data: dict, part: str, heading: str) -> list[str]:
     return bullets
 
 
+def _resolve_source_stems(profile_key: str, transcript_dir: Path) -> dict[str, str]:
+    """Resolve canonical transcript stems, falling back to registered aliases."""
+    resolved: dict[str, str] = {}
+    for part in ("A", "B"):
+        canonical = EPISODES[profile_key]["sources"][part]
+        aliases = [
+            stem
+            for stem, mapping in STEM_TO_PROFILE.items()
+            if mapping == (profile_key, part) and stem != canonical
+        ]
+        candidates = [canonical, *aliases]
+        source_stem = next(
+            (
+                stem
+                for stem in candidates
+                if (transcript_dir / f"{stem}_transcript.txt").is_file()
+            ),
+            None,
+        )
+        if source_stem is None:
+            expected = ", ".join(f"{stem}_transcript.txt" for stem in candidates)
+            raise FileNotFoundError(
+                f"Cannot build combined episode {profile_key!r}; missing Part {part} "
+                f"transcript (expected one of: {expected})"
+            )
+        resolved[part] = source_stem
+    return resolved
+
+
 def build_episode_summary(profile_key: str, transcript_dir: Path) -> str:
     """Build one seamless summary from both transcript halves."""
     try:
         data = PROFILES[profile_key]
-        episode = EPISODES[profile_key]
+        _ = EPISODES[profile_key]
     except KeyError as error:
         raise ValueError(f"Unknown curated episode profile: {profile_key}") from error
 
     transcript_dir = Path(transcript_dir).resolve()
+    source_stems = _resolve_source_stems(profile_key, transcript_dir)
     source_names = {
-        part: f"{stem}_transcript.txt" for part, stem in episode["sources"].items()
+        part: f"{stem}_transcript.txt" for part, stem in source_stems.items()
     }
-    missing = [name for name in source_names.values() if not (transcript_dir / name).is_file()]
-    if missing:
-        raise FileNotFoundError(
-            f"Cannot build combined episode; missing transcript(s): {', '.join(missing)}"
-        )
 
     lines = [
         f"# Thematic Summary: {data['title']} (Parts A & B Combined)",
@@ -109,11 +134,14 @@ def build_summary(transcript_path: Path) -> str:
     return build_episode_summary(profile_key, transcript_path.parent)
 
 
-def generate_episode_summary(profile_key: str, transcript_dir: Path) -> Path:
+def generate_episode_summary(
+    profile_key: str, transcript_dir: Path, summary_dir: Path | None = None
+) -> Path:
     """Write one combined A/B episode summary atomically."""
     episode = EPISODES[profile_key]
-    SUMMARY_DIR.mkdir(parents=True, exist_ok=True)
-    output_path = SUMMARY_DIR / f"{episode['output_stem']}_summary.md"
+    summary_dir = Path(summary_dir or SUMMARY_DIR)
+    summary_dir.mkdir(parents=True, exist_ok=True)
+    output_path = summary_dir / f"{episode['output_stem']}_summary.md"
     temporary = output_path.with_suffix(output_path.suffix + ".tmp")
     temporary.write_text(
         build_episode_summary(profile_key, transcript_dir), encoding="utf-8"
@@ -123,7 +151,9 @@ def generate_episode_summary(profile_key: str, transcript_dir: Path) -> Path:
     return output_path
 
 
-def generate_summary_from_transcript(transcript_path: Path, title: str | None = None) -> Path:
+def generate_summary_from_transcript(
+    transcript_path: Path, title: str | None = None
+) -> Path:
     """Compatibility wrapper that updates the combined episode for one transcript."""
     del title
     transcript_path = Path(transcript_path).resolve()
@@ -131,7 +161,9 @@ def generate_summary_from_transcript(transcript_path: Path, title: str | None = 
     try:
         profile_key, _ = STEM_TO_PROFILE[stem]
     except KeyError as error:
-        raise ValueError(f"No combined episode mapping for {transcript_path.name}") from error
+        raise ValueError(
+            f"No combined episode mapping for {transcript_path.name}"
+        ) from error
     return generate_episode_summary(profile_key, transcript_path.parent)
 
 

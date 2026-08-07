@@ -39,11 +39,28 @@ def download_track(track: Track, force: bool = False, max_retries: int = 5) -> P
     )
 
     for attempt in range(1, max_retries + 1):
-        print(f"Downloading [{track['index']:02d}] {track['title']} (attempt {attempt})...")
+        print(
+            f"Downloading [{track['index']:02d}] {track['title']} (attempt {attempt})..."
+        )
         try:
             part_path.unlink(missing_ok=True)
-            with urllib.request.urlopen(request, timeout=60) as response, part_path.open("wb") as file:
-                expected = int(response.headers.get("Content-Length", 0))
+            with urllib.request.urlopen(
+                request, timeout=60
+            ) as response, part_path.open("wb") as file:
+                content_type = (
+                    response.headers.get("Content-Type", "").partition(";")[0].lower()
+                )
+                if content_type.startswith("text/") or content_type in {
+                    "application/json",
+                    "application/xml",
+                }:
+                    raise OSError(
+                        f"server returned non-audio content type {content_type!r}"
+                    )
+                try:
+                    expected = int(response.headers.get("Content-Length", 0))
+                except (TypeError, ValueError):
+                    expected = 0
                 downloaded = 0
                 while chunk := response.read(256 * 1024):
                     file.write(chunk)
@@ -57,7 +74,9 @@ def download_track(track: Track, force: bool = False, max_retries: int = 5) -> P
                         sys.stdout.flush()
 
             if expected and downloaded != expected:
-                raise OSError(f"incomplete download: expected {expected} bytes, received {downloaded}")
+                raise OSError(
+                    f"incomplete download: expected {expected} bytes, received {downloaded}"
+                )
             if downloaded < MIN_AUDIO_BYTES:
                 raise OSError(f"download is unexpectedly small ({downloaded} bytes)")
 

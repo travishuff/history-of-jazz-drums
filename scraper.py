@@ -33,11 +33,14 @@ def fetch_tracks(page_url: str = PAGE_URL) -> list[Track]:
         headers={"User-Agent": "history-of-jazz-drums/1.0 (+educational archive tool)"},
     )
     with urllib.request.urlopen(request, timeout=30) as response:
-        content = response.read().decode(response.headers.get_content_charset() or "utf-8")
+        content = response.read().decode(
+            response.headers.get_content_charset() or "utf-8"
+        )
 
     soup = BeautifulSoup(content, "html.parser")
     tracks: list[Track] = []
     seen_urls: set[str] = set()
+    filename_sources: dict[str, str] = {}
 
     for audio in soup.find_all("audio"):
         source = audio.find("source", src=True)
@@ -50,7 +53,9 @@ def fetch_tracks(page_url: str = PAGE_URL) -> list[Track]:
             continue
         seen_urls.add(url)
 
-        filename = urllib.parse.unquote(urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1])
+        filename = urllib.parse.unquote(
+            urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]
+        )
         stem = _safe_stem(filename)
         if not stem:
             continue
@@ -60,12 +65,21 @@ def fetch_tracks(page_url: str = PAGE_URL) -> list[Track]:
         if not title or len(title) > 120:
             title = urllib.parse.unquote(filename).rsplit(".", 1)[0]
 
+        output_filename = f"{stem}.mpga"
+        previous_url = filename_sources.get(output_filename)
+        if previous_url is not None and previous_url != url:
+            raise ValueError(
+                "Archive contains distinct audio URLs that map to the same local "
+                f"filename {output_filename!r}: {previous_url!r} and {url!r}"
+            )
+        filename_sources[output_filename] = url
+
         tracks.append(
             {
                 "index": len(tracks) + 1,
                 "title": title,
                 "url": url,
-                "filename": f"{stem}.mpga",
+                "filename": output_filename,
             }
         )
 
