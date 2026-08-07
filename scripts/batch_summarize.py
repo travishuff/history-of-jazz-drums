@@ -8,10 +8,10 @@ import tempfile
 import uuid
 from pathlib import Path
 
-from curated_summaries import EPISODES, STEM_TO_PROFILE
-from summarizer import SUMMARY_DIR, build_episode_summary
+from .curated_summaries import EPISODES, STEM_TO_PROFILE
+from .summarizer import SUMMARY_DIR, build_episode_summary
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def _render_all(transcript_dir: Path) -> dict[str, str]:

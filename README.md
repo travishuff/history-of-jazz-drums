@@ -19,22 +19,22 @@ A Python application to scrape, download, transcribe, and summarize the 32 audio
 
 - **Process the First Complete A/B Episode:**
   ```bash
-  python main.py --first
+  python -m scripts.main --first
   ```
 
 - **Process All Discovered Tracks (Batch Mode):**
   ```bash
-  python main.py --all
+  python -m scripts.main --all
   ```
 
 - **Process the Complete Episode Containing a Specific Track:**
   ```bash
-  python main.py --index 5
+  python -m scripts.main --index 5
   ```
 
 - **Retranscribe Even When a Valid Cache Exists:**
   ```bash
-  python main.py --index 5 --model large --force-transcribe
+  python -m scripts.main --index 5 --model large --force-transcribe
   ```
 
 ## Outputs
@@ -46,7 +46,7 @@ A Python application to scrape, download, transcribe, and summarize the 32 audio
 
 The summaries synthesize each complete A/B episode into explanatory thematic bullets under four core themes and,
 when useful, an episode-specific additional theme. Curated profiles in
-`curated_summaries.py` keep the prose readable and historically specific; transcript files
+`scripts/curated_summaries.py` keep the prose readable and historically specific; transcript files
 with incomplete audio or transcription are identified rather than silently padded with
 unsupported claims. The A and B material is merged seamlessly under each theme, and combined
 files use an `_AB_summary.md` suffix.
@@ -55,7 +55,7 @@ To regenerate summaries from every `transcripts/*.txt` file without downloading 
 transcribing audio again:
 
 ```bash
-python batch_summarize.py
+python -m scripts.batch_summarize
 ```
 
 Batch processing completes all selected transcriptions before it creates any combined
@@ -73,3 +73,10 @@ Run the hermetic unit, failure-path, contract, idempotency, and end-to-end tests
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Repository Layout
+
+- `scripts/` - Downloading, scraping, transcription, summary generation, and curated profile code
+- `tests/` - Hermetic unit, failure-path, contract, idempotency, and end-to-end tests
+- `transcripts/` - Timestamped source transcripts and transcription JSON
+- `summaries/` - Combined A/B thematic episode summaries

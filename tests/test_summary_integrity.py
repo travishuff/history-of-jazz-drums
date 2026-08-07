@@ -4,8 +4,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-import batch_summarize
-from curated_summaries import (
+from scripts import batch_summarize
+from scripts.curated_summaries import (
     EPISODES,
     PROFILES,
     STEM_TO_PROFILE,
@@ -14,7 +14,7 @@ from curated_summaries import (
     THEME_3,
     THEME_4,
 )
-from summarizer import build_episode_summary
+from scripts.summarizer import build_episode_summary
 
 ROOT = Path(__file__).resolve().parents[1]
 CORE_THEMES = (THEME_1, THEME_2, THEME_3, THEME_4)

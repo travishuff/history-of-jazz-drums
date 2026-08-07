@@ -6,7 +6,7 @@ from email.message import Message
 from pathlib import Path
 from unittest.mock import patch
 
-import downloader
+from scripts import downloader
 
 
 class FakeResponse:

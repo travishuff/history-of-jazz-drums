@@ -6,7 +6,7 @@ from io import StringIO
 from pathlib import Path
 from unittest.mock import patch
 
-import main as pipeline_main
+from scripts import main as pipeline_main
 
 
 def archive_tracks():

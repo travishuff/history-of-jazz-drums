@@ -5,13 +5,10 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-import batch_summarize
-import downloader
-import main as pipeline_main
-import transcriber
-from curated_summaries import EPISODES
-from scraper import fetch_tracks
-from summarizer import build_episode_summary, build_summary
+from scripts import batch_summarize, downloader, main as pipeline_main, transcriber
+from scripts.curated_summaries import EPISODES
+from scripts.scraper import fetch_tracks
+from scripts.summarizer import build_episode_summary, build_summary
 
 
 class FakeResponse:

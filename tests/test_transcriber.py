@@ -7,7 +7,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-import transcriber
+from scripts import transcriber
 
 
 class FakeSegment:

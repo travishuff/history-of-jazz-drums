@@ -6,11 +6,11 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from curated_summaries import EPISODES, STEM_TO_PROFILE
-from downloader import download_track
-from scraper import Track, fetch_tracks
-from summarizer import generate_episode_summary
-from transcriber import transcribe_audio
+from .curated_summaries import EPISODES, STEM_TO_PROFILE
+from .downloader import download_track
+from .scraper import Track, fetch_tracks
+from .summarizer import generate_episode_summary
+from .transcriber import transcribe_audio
 
 
 def _track_mapping(track: Track) -> tuple[str, str]:

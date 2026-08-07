@@ -13,7 +13,8 @@ from pathlib import Path
 # Prevent OpenMP duplicate initialization crash on macOS
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
-TRANSCRIPT_DIR = Path(__file__).parent / "transcripts"
+ROOT = Path(__file__).resolve().parents[1]
+TRANSCRIPT_DIR = ROOT / "transcripts"
 CACHE_SCHEMA_VERSION = 1
 
 

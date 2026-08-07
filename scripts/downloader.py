@@ -10,9 +10,10 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from scraper import Track
+from .scraper import Track
 
-DOWNLOAD_DIR = Path(__file__).parent / "downloads"
+ROOT = Path(__file__).resolve().parents[1]
+DOWNLOAD_DIR = ROOT / "downloads"
 MIN_AUDIO_BYTES = 100_000
 
 
@@ -97,7 +98,7 @@ def download_track(track: Track, force: bool = False, max_retries: int = 5) -> P
 
 
 if __name__ == "__main__":
-    from scraper import fetch_tracks
+    from .scraper import fetch_tracks
 
     tracks = fetch_tracks()
     if tracks:

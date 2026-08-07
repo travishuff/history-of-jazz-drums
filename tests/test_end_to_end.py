@@ -9,11 +9,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-import downloader
-import main as pipeline_main
-import scraper
-import summarizer
-import transcriber
+from scripts import downloader, main as pipeline_main, scraper, summarizer, transcriber
 
 
 class FakeResponse:

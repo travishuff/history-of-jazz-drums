@@ -6,7 +6,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from curated_summaries import (
+from .curated_summaries import (
     EPISODES,
     PROFILES,
     STEM_TO_PROFILE,
@@ -16,7 +16,8 @@ from curated_summaries import (
     THEME_4,
 )
 
-SUMMARY_DIR = Path(__file__).resolve().parent / "summaries"
+ROOT = Path(__file__).resolve().parents[1]
+SUMMARY_DIR = ROOT / "summaries"
 CORE_THEMES = (THEME_1, THEME_2, THEME_3, THEME_4)
 
 
@@ -169,5 +170,7 @@ def generate_summary_from_transcript(
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        raise SystemExit("Usage: python summarizer.py <path_to_transcript_file>")
+        raise SystemExit(
+            "Usage: python -m scripts.summarizer <path_to_transcript_file>"
+        )
     generate_summary_from_transcript(Path(sys.argv[1]))
